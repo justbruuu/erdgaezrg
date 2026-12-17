@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <button onclick="openCloak()" style="padding:15px 30px; font-size:18px; cursor:pointer;">Launch Site</button>
+    <script>
+      function openCloak() {
+        var win = window.open('about:blank');
+        var iframe = win.document.createElement('iframe');
+        iframe.style.width = "100%";
+        iframe.style.height = "100%";
+        iframe.style.border = "none";
+        iframe.style.margin = "0";
+        win.document.body.style.margin = "0";
+        iframe.src = "https://sites.google.com/view/interstellargamey/goininterstellar-app";
+        win.document.body.appendChild(iframe);
+      }
+    </script>
+  </body>
+</html>
